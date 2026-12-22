@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Chave de Fenda e Phillips">
+  <rect width="320" height="240" rx="14" fill="#f8fafc"/>
+  <rect x="144" y="38" width="32" height="72" rx="10" fill="#1e3a5f"/>
+  <rect x="149" y="50" width="22" height="48" rx="4" fill="#0ea5e9"/>
+  <rect x="156" y="110" width="8" height="82" fill="#64748b"/>
+  <polygon points="154,192 166,192 162,206 158,206" fill="#1e3a5f"/>
+</svg>

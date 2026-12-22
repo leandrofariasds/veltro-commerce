@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Prevent PHP execution inside product images directory
+<FilesMatch "(?i)\.(?:php|phtml|phar|php[0-9]?)$">
+    Require all denied
+</FilesMatch>

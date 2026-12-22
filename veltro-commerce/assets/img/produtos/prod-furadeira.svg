@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Furadeira Elétrica">
+  <rect width="320" height="240" rx="14" fill="#f8fafc"/>
+  <rect x="75" y="70" width="120" height="54" rx="12" fill="#1e3a5f"/>
+  <rect x="195" y="82" width="35" height="30" rx="4" fill="#64748b"/>
+  <rect x="230" y="93" width="42" height="8" rx="3" fill="#94a3b8"/>
+  <path d="M110,124 L138,124 L126,188 L98,188 Z" fill="#0ea5e9"/>
+  <rect x="92" y="182" width="42" height="14" rx="4" fill="#1e3a5f"/>
+</svg>

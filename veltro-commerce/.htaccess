@@ -1,0 +1,31 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Redirect legacy product URL to friendly URL
+    RewriteCond %{THE_REQUEST} \s/+.*?loja/produto\.php\?id=([0-9]+)[\s&] [NC]
+    RewriteRule ^loja/produto\.php$ produto/%1? [R=302,L,NE]
+
+    # Friendly URLs
+    RewriteRule ^produto/([0-9]+)/?$ loja/produto.php?id=$1 [L,QSA,NC]
+    RewriteRule ^produtos/?$ loja/produtos.php [L,NC]
+    RewriteRule ^carrinho/?$ loja/carrinho.php [L,NC]
+
+    # Admin & POS shortcuts
+    RewriteRule ^painel/?$ admin/index.php [L,NC]
+    RewriteRule ^pedidos/?$ admin/pedidos.php [L,NC]
+    RewriteRule ^vendas/?$ balcao/vendas.php [L,NC]
+    RewriteRule ^estoque/?$ balcao/estoque.php [L,NC]
+
+    # Keep real files and directories accessible
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+</IfModule>
+
+# Block access to sensitive files
+<FilesMatch "(?i)^(?:\.env.*|\.htaccess|\.htpasswd|composer\.(?:json|lock)|.*\.(?:sql|bak|ini|log|zip))$">
+    Require all denied
+</FilesMatch>

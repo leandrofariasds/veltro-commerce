@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Alicate Universal">
+  <rect width="320" height="240" rx="14" fill="#f8fafc"/>
+  <path d="M120,50 L150,110 L170,110 L200,50 L182,45 L160,92 L138,45 Z" fill="#64748b" stroke="#1e3a5f" stroke-width="3"/>
+  <circle cx="160" cy="112" r="12" fill="#94a3b8" stroke="#1e3a5f" stroke-width="3"/>
+  <path d="M148,122 C130,150 118,180 118,200" fill="none" stroke="#0ea5e9" stroke-width="14" stroke-linecap="round"/>
+  <path d="M172,122 C190,150 202,180 202,200" fill="none" stroke="#0ea5e9" stroke-width="14" stroke-linecap="round"/>
+</svg>
